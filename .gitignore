@@ -1,0 +1,3 @@
+*.cif
+work_dirs/
+orca_calcs/
